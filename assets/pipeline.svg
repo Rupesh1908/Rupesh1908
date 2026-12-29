@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 156" width="1120" height="156" role="img" aria-label="CI/CD Pipeline Flow: GitHub to Jenkins to Security Scans to Docker to AWS">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="156" rx="16" fill="url(#pbg)" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1.2"/>
+  <text x="28" y="29" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.6">END-TO-END DEVSECOPS WORKFLOW</text>
+
+  <!-- Connectors -->
+  <g stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <line x1="204" y1="88" x2="236" y2="88"/>
+    <polygon points="236,83 246,88 236,93" fill="#38bdf8"/>
+    <line x1="422" y1="88" x2="454" y2="88"/>
+    <polygon points="454,83 464,88 454,93" fill="#38bdf8"/>
+    <line x1="640" y1="88" x2="672" y2="88"/>
+    <polygon points="672,83 682,88 672,93" fill="#f59e0b"/>
+    <line x1="858" y1="88" x2="890" y2="88"/>
+    <polygon points="890,83 900,88 890,93" fill="#34d399"/>
+  </g>
+
+  <!-- Stage 1 -->
+  <g transform="translate(28, 46)">
+    <rect width="176" height="84" rx="12" fill="#131c28" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="156" cy="20" r="4" fill="#38bdf8"/>
+    <text x="16" y="24" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">STAGE 01</text>
+    <text x="16" y="48" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Source &amp; Hook</text>
+    <text x="16" y="68" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Git · GitHub Webhooks</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(246, 46)">
+    <rect width="176" height="84" rx="12" fill="#131c28" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="156" cy="20" r="4" fill="#38bdf8"/>
+    <text x="16" y="24" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">STAGE 02</text>
+    <text x="16" y="48" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">CI Build</text>
+    <text x="16" y="68" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Jenkins · Groovy · Maven</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(464, 46)">
+    <rect width="176" height="84" rx="12" fill="#131c28" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <circle cx="156" cy="20" r="4" fill="#f59e0b"/>
+    <text x="16" y="24" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">STAGE 03</text>
+    <text x="16" y="48" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Security Scans</text>
+    <text x="16" y="68" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SonarQube · OWASP · Trivy</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(682, 46)">
+    <rect width="176" height="84" rx="12" fill="#131c28" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="156" cy="20" r="4" fill="#38bdf8"/>
+    <text x="16" y="24" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">STAGE 04</text>
+    <text x="16" y="48" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Containerize</text>
+    <text x="16" y="68" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Docker · Kubernetes</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <g transform="translate(900, 46)">
+    <rect width="192" height="84" rx="12" fill="#131c28" stroke="#34d399" stroke-opacity="0.45"/>
+    <circle cx="172" cy="20" r="4" fill="#34d399"/>
+    <text x="16" y="24" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">STAGE 05</text>
+    <text x="16" y="48" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Deploy &amp; Secure</text>
+    <text x="16" y="68" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">AWS EC2 · S3 · IAM · SSH</text>
+  </g>
+</svg>
