@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://rupesh-portfolio-zmdy32jaeq-as.a.run.app">
+  <a href="https://uppuleti-rupesh.cloud.run">
     <img src="./assets/header.svg" alt="Uppuleti Rupesh — DevOps Engineer" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://rupesh-portfolio-zmdy32jaeq-as.a.run.app">
+  <a href="https://uppuleti-rupesh.cloud.run">
     <img src="https://img.shields.io/badge/LIVE_3D_PORTFOLIO-Explore_Now-f59e0b?style=for-the-badge&logo=googlecloud&logoColor=0b1017" alt="Live 3D Portfolio" />
   </a>
   <a href="https://linkedin.com/in/rupesh-uppuleti-650b09420">
@@ -26,7 +26,7 @@ I'm **Uppuleti Rupesh**, a **DevOps Engineer** with a **B.Tech in Computer Scien
 Currently working as a **DevOps Engineer (Trainee) at PySpiders**, I focus on **Linux administration, Jenkins CI/CD automation, Maven builds, AWS core services, Docker containerization, Kubernetes orchestration, and DevSecOps scanning** to improve release velocity, reliability, scalability, and security.
 
 - 🔭 **Currently:** DevOps Engineer (Trainee) @ **PySpiders | DevOps** (`June 2026 – Present`)
-- 🌐 **Live 3D Portfolio:** [rupesh-portfolio-zmdy32jaeq-as.a.run.app](https://rupesh-portfolio-zmdy32jaeq-as.a.run.app)
+- 🌐 **Live 3D Portfolio:** [uppuleti-rupesh.cloud.run](https://uppuleti-rupesh.cloud.run)
 - 📍 **Based in:** Tirupati, India
 - 🏅 **Highlights:** NPTEL *The Joy of Computing Using Python* · Led college Kabaddi team to the finals
 - 📫 **Reach me:** [rupeshuppuleti6@gmail.com](mailto:rupeshuppuleti6@gmail.com)
@@ -103,7 +103,7 @@ Currently working as a **DevOps Engineer (Trainee) at PySpiders**, I focus on **
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Rupesh1908/rupesh-portfolio">🌐 Interactive 3D DevOps Portfolio</a></h4>
       <p>Zero-dependency 3D portfolio featuring a rotatable cloud infrastructure cluster, 3D pipeline simulator, draggable skill sphere, and interactive resume terminal.</p>
-      <p><strong>Live:</strong> <a href="https://rupesh-portfolio-zmdy32jaeq-as.a.run.app">rupesh-portfolio-zmdy32jaeq-as.a.run.app</a><br />
+      <p><strong>Live:</strong> <a href="https://uppuleti-rupesh.cloud.run">uppuleti-rupesh.cloud.run</a><br />
       <code>HTML/CSS/JS</code> · <code>3D Canvas</code> · <code>Node.js</code> · <code>Cloud Run</code></p>
     </td>
     <td width="50%" valign="top">
@@ -149,5 +149,5 @@ Currently working as a **DevOps Engineer (Trainee) at PySpiders**, I focus on **
 </p>
 
 <p align="center">
-  <a href="https://rupesh-portfolio-zmdy32jaeq-as.a.run.app"><strong>Explore my interactive 3D Portfolio →</strong></a>
+  <a href="https://uppuleti-rupesh.cloud.run"><strong>Explore my interactive 3D Portfolio →</strong></a>
 </p>
