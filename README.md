@@ -8,7 +8,7 @@
   <a href="https://uppuleti-rupesh.cloud.run">
     <img src="https://img.shields.io/badge/LIVE_3D_PORTFOLIO-Explore_Now-f59e0b?style=for-the-badge&logo=googlecloud&logoColor=0b1017" alt="Live 3D Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/rupesh-uppuleti-650b09420">
+  <a href="https://www.linkedin.com/in/rupesh-uppuleti">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0284c7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rupeshuppuleti6@gmail.com">
